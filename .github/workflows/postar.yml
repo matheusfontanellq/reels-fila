@@ -3,10 +3,13 @@ name: postar-reel-teste
 on:
   schedule:
     - cron: "5 12 * * *"   # 09:05 Brasília
-    - cron: "35 14 * * *"  # 11:35
-    - cron: "5 17 * * *"   # 14:05
-    - cron: "35 19 * * *"  # 16:35
-    - cron: "5 22 * * *"   # 19:05
+    - cron: "50 13 * * *"  # 10:50
+    - cron: "35 15 * * *"  # 12:35
+    - cron: "20 17 * * *"  # 14:20
+    - cron: "5 19 * * *"   # 16:05
+    - cron: "50 20 * * *"  # 17:50
+    - cron: "35 22 * * *"  # 19:35
+    - cron: "5 0 * * *"    # 21:05
   workflow_dispatch:
   push:
     paths: ["disparar.txt"]
