@@ -54,7 +54,7 @@ asset = json.loads(urllib.request.urlopen(up, timeout=300).read())
 video_url = asset["browser_download_url"]
 print("URL", video_url)
 c = req(f"{API}/{IG}/media", {
-    "media_type": "REELS", "video_url": video_url, "caption": item["legenda"],
+    "media_type": "REELS", "video_url": video_url, "caption": item["legenda"] + "\n\nSegue @omatheusfontanella para mais sobre imóveis.",
     "share_to_feed": "false", "trial_params": json.dumps({"graduation_strategy": "MANUAL"}),
     "access_token": TOKEN})
 cid = c["id"]
