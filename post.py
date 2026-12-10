@@ -33,7 +33,26 @@ if not item:
     sys.exit(0)
 print("Postando", item["arquivo"])
 
-video_url = f"https://github.com/{REPO}/releases/download/{TAG}/{item['arquivo']}"
+raw = f"https://raw.githubusercontent.com/{REPO}/videos/{item['arquivo']}"
+local = "/tmp/" + item["arquivo"]
+urllib.request.urlretrieve(raw, local)
+ghh = {"Authorization": f"Bearer {GH}", "Accept": "application/vnd.github+json"}
+try:
+    rel = gh(f"/releases/tags/{TAG}")
+except urllib.error.HTTPError:
+    r = urllib.request.Request(f"https://api.github.com/repos/{REPO}/releases",
+        data=json.dumps({"tag_name": TAG, "name": "Fila de vídeos", "body": "Vídeo do próximo post."}).encode(),
+        headers=ghh, method="POST")
+    rel = json.loads(urllib.request.urlopen(r).read())
+for a in rel.get("assets", []):
+    if a["name"] == item["arquivo"]:
+        gh(f"/releases/assets/{a['id']}", method="DELETE")
+up = urllib.request.Request(
+    f"https://uploads.github.com/repos/{REPO}/releases/{rel['id']}/assets?name={urllib.parse.quote(item['arquivo'])}",
+    data=open(local, "rb").read(), headers={**ghh, "Content-Type": "video/mp4"}, method="POST")
+asset = json.loads(urllib.request.urlopen(up, timeout=300).read())
+video_url = asset["browser_download_url"]
+print("URL", video_url)
 c = req(f"{API}/{IG}/media", {
     "media_type": "REELS", "video_url": video_url, "caption": item["legenda"],
     "share_to_feed": "false", "trial_params": json.dumps({"graduation_strategy": "MANUAL"}),
@@ -63,10 +82,12 @@ json.dump(fila, open("fila.json", "w"), ensure_ascii=False, indent=1)
 print("Publicado", p)
 
 try:
-    rel = gh(f"/releases/tags/{TAG}")
-    for a in rel["assets"]:
-        if a["name"] == item["arquivo"]:
-            gh(f"/releases/assets/{a['id']}", method="DELETE")
-            print("Vídeo apagado do repositório.")
+    gh(f"/releases/assets/{asset['id']}", method="DELETE")
+    info = gh(f"/contents/{urllib.parse.quote(item['arquivo'])}?ref=videos")
+    d = urllib.request.Request(f"https://api.github.com/repos/{REPO}/contents/{urllib.parse.quote(item['arquivo'])}",
+        data=json.dumps({"message": "postado: " + item["arquivo"], "sha": info["sha"], "branch": "videos"}).encode(),
+        headers=ghh, method="DELETE")
+    urllib.request.urlopen(d)
+    print("Vídeo apagado do repositório.")
 except Exception as e:
     print("Falha ao apagar vídeo:", e)
