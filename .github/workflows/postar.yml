@@ -8,6 +8,8 @@ on:
     - cron: "35 19 * * *"  # 16:35
     - cron: "5 22 * * *"   # 19:05
   workflow_dispatch:
+  push:
+    paths: ["disparar.txt"]
 
 concurrency:
   group: postar
