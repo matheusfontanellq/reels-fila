@@ -758,5 +758,425 @@
   "legenda": "Ações ou imóveis? Barsi responde.",
   "data": "2026-12-24",
   "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao01.mp4",
+  "legenda": "A avaliação não é pra agradar o dono.",
+  "data": "2026-12-24",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao01.mp4",
+  "legenda": "Até a proposta ruim vai pro vendedor.",
+  "data": "2026-12-24",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao01.mp4",
+  "legenda": "Mais clientes não vai te fazer vender mais.",
+  "data": "2026-12-24",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao01.mp4",
+  "legenda": "Não existe exclusividade de boca.",
+  "data": "2026-12-24",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao01.mp4",
+  "legenda": "Por que você quer vender?",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao01.mp4",
+  "legenda": "Proposta com permuta: como funciona.",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao01.mp4",
+  "legenda": "Sem exclusividade, você trabalha de graça.",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao02.mp4",
+  "legenda": "Seu imóvel vale menos do que você acha?",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao02.mp4",
+  "legenda": "O corretor não decide por você.",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao02.mp4",
+  "legenda": "O problema não é falta de cliente.",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao02.mp4",
+  "legenda": "Sem contrato, sem exclusividade.",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao02.mp4",
+  "legenda": "O motivo da venda define o preço.",
+  "data": "2026-12-25",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao02.mp4",
+  "legenda": "Trocar imóvel por imóvel vale a pena?",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao02.mp4",
+  "legenda": "Corretor, pare de trabalhar de graça.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao03.mp4",
+  "legenda": "O corretor que te elogia o preço mente.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao03.mp4",
+  "legenda": "Recebeu proposta baixa? Faça isso.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao03.mp4",
+  "legenda": "Corretor, pare de correr atrás de lead.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao03.mp4",
+  "legenda": "O acordo que não vale nada.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao03.mp4",
+  "legenda": "A pergunta que muda o preço.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao03.mp4",
+  "legenda": "Recebeu permuta? Cuidado com isso.",
+  "data": "2026-12-26",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao03.mp4",
+  "legenda": "O corretor que nunca recebe.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao04.mp4",
+  "legenda": "Avaliação boa é a que incomoda.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao04.mp4",
+  "legenda": "Proposta ruim também é informação.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao04.mp4",
+  "legenda": "Por que você atende muito e vende pouco.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao04.mp4",
+  "legenda": "Corretor, você está desprotegido.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao04.mp4",
+  "legenda": "Sem essa resposta, não dá pra precificar.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao04.mp4",
+  "legenda": "Permuta: bom negócio ou armadilha?",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao04.mp4",
+  "legenda": "Você faz tudo e outro vende.",
+  "data": "2026-12-27",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao05.mp4",
+  "legenda": "Por que seu imóvel não vende.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao05.mp4",
+  "legenda": "Seu corretor esconde propostas?",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao05.mp4",
+  "legenda": "O segredo de quem vende todo mês.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao05.mp4",
+  "legenda": "Palavra não segura comissão.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao05.mp4",
+  "legenda": "Pressa ou paciência? O preço muda.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao05.mp4",
+  "legenda": "Como avaliar uma permuta.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao05.mp4",
+  "legenda": "Por que exclusividade importa.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao06.mp4",
+  "legenda": "Preço de coração não vende imóvel.",
+  "data": "2026-12-28",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao06.mp4",
+  "legenda": "Toda proposta tem que chegar em você.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao06.mp4",
+  "legenda": "Mais lead, menos venda?",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao06.mp4",
+  "legenda": "Exclusividade só vale assinada.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao06.mp4",
+  "legenda": "O que todo corretor deve perguntar.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao06.mp4",
+  "legenda": "O que ninguém te explica sobre permuta.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao06.mp4",
+  "legenda": "Quem não tem exclusividade perde.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao07.mp4",
+  "legenda": "O erro nº 1 de quem quer vender.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao07.mp4",
+  "legenda": "O erro que trava a venda.",
+  "data": "2026-12-29",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao07.mp4",
+  "legenda": "O que realmente fecha negócio.",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao07.mp4",
+  "legenda": "O dono prometeu. E aí?",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao07.mp4",
+  "legenda": "Precificar sem isso é chute.",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao07.mp4",
+  "legenda": "Vender e comprar num negócio só.",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao07.mp4",
+  "legenda": "Trabalhou, mas não recebeu?",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao08.mp4",
+  "legenda": "Quanto vale seu imóvel de verdade?",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao08.mp4",
+  "legenda": "Quem decide a venda é o dono.",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao08.mp4",
+  "legenda": "Você não precisa de mais clientes.",
+  "data": "2026-12-30",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao08.mp4",
+  "legenda": "Como perder uma venda sem perceber.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao08.mp4",
+  "legenda": "O detalhe que define o valor.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao08.mp4",
+  "legenda": "Permuta em 30 segundos.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao08.mp4",
+  "legenda": "O contrato que protege seu trabalho.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao09.mp4",
+  "legenda": "A verdade que o dono não quer ouvir.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao09.mp4",
+  "legenda": "Nunca descarte uma proposta.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao09.mp4",
+  "legenda": "Isso vende mais que anúncio.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao09.mp4",
+  "legenda": "O papel que todo corretor precisa.",
+  "data": "2026-12-31",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao09.mp4",
+  "legenda": "Seu motivo vale dinheiro.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao09.mp4",
+  "legenda": "Aceitar ou não a permuta?",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao09.mp4",
+  "legenda": "Exclusividade não é luxo.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video1_versao10.mp4",
+  "legenda": "Avaliação não é opinião.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video2_versao10.mp4",
+  "legenda": "A proposta que você nunca viu.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video3_versao10.mp4",
+  "legenda": "O erro do corretor ocupado.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video4_versao10.mp4",
+  "legenda": "Confiou na palavra? Errou.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video5_versao10.mp4",
+  "legenda": "Antes do preço, o porquê.",
+  "data": "2027-01-01",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video6_versao10.mp4",
+  "legenda": "O erro mais comum na permuta.",
+  "data": "2027-01-02",
+  "status": "pendente"
+ },
+ {
+  "arquivo": "L6_video7_versao10.mp4",
+  "legenda": "5 corretores, 1 comissão.",
+  "data": "2027-01-02",
+  "status": "pendente"
  }
 ]
