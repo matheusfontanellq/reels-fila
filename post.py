@@ -16,7 +16,8 @@ def req(url, data=None, headers=None, method=None):
             t = resp.read()
             return json.loads(t) if t else {}
     except urllib.error.HTTPError as e:
-        print("HTTP", e.code, e.read().decode()[:800])
+        body = e.read().decode()[:800]
+        print("HTTP", e.code, body)
         raise
 
 
@@ -74,7 +75,15 @@ else:
     print("Tempo esgotado; tenta de novo no próximo horário.")
     sys.exit(1)
 
-p = req(f"{API}/{IG}/media_publish", {"creation_id": cid, "access_token": TOKEN})
+try:
+    p = req(f"{API}/{IG}/media_publish", {"creation_id": cid, "access_token": TOKEN})
+except urllib.error.HTTPError as e:
+    if e.code == 400:
+        print("Limite diário de reels de teste atingido; tenta no próximo horário.")
+        try: gh(f"/releases/assets/{asset['id']}", method="DELETE")
+        except Exception: pass
+        sys.exit(0)
+    raise
 item["status"] = "postado"
 item["media_id"] = p.get("id")
 item["postado_em"] = datetime.datetime.utcnow().isoformat(timespec="minutes") + "Z"
